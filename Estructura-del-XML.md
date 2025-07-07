@@ -11,3 +11,17 @@
   </Producto>
   <!-- Más productos... -->
 </Productos>
+---------------------------------------------------
+Campos utilizados:
+---------------------------------------------------
+Nombre: nombre del producto
+
+Descripcion: breve texto descriptivo
+
+Precio: número sin moneda
+
+Disponible: sí / no
+
+Imagen: ruta a la imagen
+
+
